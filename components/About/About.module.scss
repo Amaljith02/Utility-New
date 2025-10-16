@@ -1,0 +1,43 @@
+.about_section {
+    width: 100%;
+    position: relative;
+
+    .about_container {
+        display: flex;
+        justify-content: space-between;
+        color: white;
+        position: relative;
+        z-index: 1;
+
+        .content_sec {
+            width: 50%;
+
+            h2 {
+                font-size: 2.5rem;
+                font-family: var(--font2);
+                font-weight: 100;
+                color: var(--white);
+                margin-bottom: 20px;
+                letter-spacing: 1px;
+           
+            }
+
+            p {
+                font-size: 1.16rem;
+                color: #dcdcdc;
+                margin-bottom: 30px;
+                font-family: var(--font3);
+            }
+        }
+
+        .image_sec {
+            width: 45%;
+
+            img {
+                width: 100%;
+                height: auto;
+                border-radius: 8px;
+            }
+        }
+    }
+}
