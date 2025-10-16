@@ -1,0 +1,22 @@
+@import '/styles/base';
+
+
+.button {
+    position: relative;
+    background: var(--primary3);
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border: 2px solid #ffffff;
+        border-radius: 8px;
+        transform: translate(5px, 5px);
+    }
+}

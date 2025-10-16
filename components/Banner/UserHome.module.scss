@@ -1,0 +1,51 @@
+.userhomeMainBody {
+  width: 100%;
+  background-color: #fff;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100dvh;
+  position: relative;
+
+  &::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 50%;
+    z-index: 0;
+    content: '';
+    background: linear-gradient(to left, rgb(0, 0, 0), rgba(255, 255, 255, 0));
+  }
+}
+
+
+
+.userhomeIntroductionBody {
+  display: flex;
+  align-items: center;
+  z-index: 1;
+  position: relative;
+  justify-content: end;
+  min-height: inherit;
+}
+
+
+
+
+.userhomeIntroRightBody {
+  width: 50%;
+  height: auto;
+  color: white;
+
+  h1 {
+    font-size: 3rem;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* For Firefox */
+    background-clip: text;
+    color: transparent;
+  }
+}
